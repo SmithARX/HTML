@@ -72,3 +72,35 @@
 .item.item.active img.title{
     animation: toActive 0.5s ease-in-out; 
 }
+
+@media (max-width: 768px) {
+    .item .title {
+        font-size: clamp(2rem, 11.5vw, 4.5rem);
+    }
+
+    .item .refri {
+        width: clamp(220px, 62vw, 340px);
+    }
+
+    .item .fruit {
+        width: 150vw;
+        max-width: none;
+        top: 56%;
+        left: 50%;
+        transform: translate(-50%, -50%)
+    }
+
+    #prev, #next {
+        width: 40px;
+        height: 40px;
+        font-size: large;
+    }
+
+    #prev {
+        left: 12px;
+    }
+
+    #next {
+        right: 12px;
+    }
+}

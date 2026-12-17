@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DevCoffe | HomePage</title>
+    <title>DevCoffee | HomePage</title>
     <link rel="stylesheet" href="style.css">
     <script src="https://kit.fontawesome.com/d4d69bca9d.js" crossorigin="anonymous"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,33 +16,36 @@
             <a href="#" class="logo">
                 <img src="./img/logo.webp" alt="Logo do site">
             </a>
-            <nav class="nav-bar">
+            <nav class="nav-bar" id="nav-bar">
                 <a href="#home">Home</a>
                 <a href="#about">Sobre</a>
                 <a href="#menu">Menu</a>
                 <a href="#review">Avaliações</a>
-                <a href="#address">Endereço</a >
+                <a href="#address">Endereço</a>
             </nav>
             <div class="icons">
-                <i class="fa-solid fa-magnifying-glass icon" style="color: white;", font-size="30px"></i>
-                <i class="fa-solid fa-cart-shopping icon" style="color: rgb(255, 255, 255);", font-size="30px"></i>
+                <i class="fa-solid fa-magnifying-glass icon" aria-label="Buscar"></i>
+                <i class="fa-solid fa-cart-shopping icon" aria-label="Carrinho"></i>
+                <i class="fa-solid fa-bars icon" id="menu-btn" aria-label="Abrir menu"></i>
             </div>
         </section>
     </header>
+
     <div class="home-container">
         <section id="home">
             <div class="content">
-                <h3>Code com o melhor cafe da região</h3>
+                <h3>Code com o melhor café da região</h3>
                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum, quisquam architecto praesentium aliquam rerum eos veniam, sequi, tempore sed beatae consequatur. Consequatur dicta facere ipsum hic fugit labore odio cupiditate!</p>
-                <a href="" class="btn">Pegue o seu agora</a>
+                <a href="#menu" class="btn">Pegue o seu agora</a>
             </div>
         </section>
     </div>
+
     <section class="about" id="about">
-        <h2 class="title">Sobre <span>Nos</span></h2>
+        <h2 class="title">Sobre <span>Nós</span></h2>
         <div class="row">
-            <div>
-                <img src="./img/about-img.webp" class="image-content">
+            <div class="image-wrapper">
+                <img src="./img/about-img.webp" alt="Sobre nosso café" class="image-content">
             </div>
             <div class="content">
                 <h3>O Que Faz Nosso Café Especial</h3>
@@ -52,6 +55,7 @@
             </div> 
         </div>
     </section>
+
     <section class="menu" id="menu">
         <h2 class="title">Nosso<span> Menu</span></h2>
         <div class="box-container">
@@ -92,65 +96,84 @@
                 <a href="#" class="btn">Adicione ao carrinho</a>
             </div>
         </div>
-
     </section>
+
     <section class="review" id="review">
         <h2 class="title">Nossos<span> Clientes</span></h2>
         <div class="box-container">
             <div class="box">
-                <img src="./img/quote-img.webp" alt="">
+                <img src="./img/quote-img.webp" alt="Aspas">
                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore voluptas, tempora sequi sunt, explicabo vitae fugiat provident officiis sint repudiandae doloribus et incidunt nobis eum alias sapiente labore nihil reiciendis?</p>
-                <img src="./img/pic-1.webp" alt="foto-cliente" class="user">
+                <img src="./img/pic-1.webp" alt="João da Silva" class="user">
                 <h3>João da Silva</h3>
                 <div class="star">
-                    <i class="fa-solid fa-star" style="color:white"></i>
-                    <i class="fa-solid fa-star" style="color:white"></i>
-                    <i class="fa-solid fa-star" style="color:white"></i>
-                    <i class="fa-solid fa-star" style="color:white"></i>
-                    <i class="fa-solid fa-star-half-stroke" style="color: white;"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
                 </div>
             </div>
             
             <div class="box">
-                <img src="./img/quote-img.webp" alt="">
+                <img src="./img/quote-img.webp" alt="Aspas">
                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore voluptas, tempora sequi sunt, explicabo vitae fugiat provident officiis sint repudiandae doloribus et incidunt nobis eum alias sapiente labore nihil reiciendis?</p>
-                <img src="./img/pic-2.webp" alt="foto-cliente" class="user">
+                <img src="./img/pic-2.webp" alt="Maria Pereira" class="user">
                 <h3>Maria Pereira</h3>
                 <div class="star">
-                    <i class="fa-solid fa-star" style="color:white"></i>
-                    <i class="fa-solid fa-star" style="color:white"></i>
-                    <i class="fa-solid fa-star" style="color:white"></i>
-                    <i class="fa-solid fa-star" style="color:white"></i>
-                    <i class="fa-solid fa-star" style="color:white"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
                 </div>
             </div>
+
             <div class="box">
-                <img src="./img/quote-img.webp" alt="">
+                <img src="./img/quote-img.webp" alt="Aspas">
                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore voluptas, tempora sequi sunt, explicabo vitae fugiat provident officiis sint repudiandae doloribus et incidunt nobis eum alias sapiente labore nihil reiciendis?</p>
-                <img src="./img/pic-3.webp" alt="foto-cliente" class="user">
+                <img src="./img/pic-3.webp" alt="Francisco Emanuel" class="user">
                 <h3>Francisco Emanuel</h3>
                 <div class="star">
-                    <i class="fa-solid fa-star" style="color:white"></i>
-                    <i class="fa-solid fa-star" style="color:white"></i>
-                    <i class="fa-solid fa-star" style="color:white"></i>
-                    <i class="fa-solid fa-star-half-stroke" style="color: white;"></i>
-                    <i class="fa-regular fa-star" style="color: white;"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                    <i class="fa-regular fa-star"></i>
                 </div>
             </div>
         </div>
     </section>
+
     <section class="address" id="address">
         <h2 class="title">Nosso <span>Endereço</span></h2>
-        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7509.898848929736!2d-44.08805966415401!3d-19.757303278789067!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xa68d50c99ca139%3A0x540353f4288b6173!2sDonna%20Coffee%20%26%20Cakes!5e0!3m2!1spt-BR!2sbr!4v1795398881466!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7509.898848929736!2d-44.08805966415401!3d-19.757303278789067!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xa68d50c99ca139%3A0x540353f4288b6173!2sDonna%20Coffee%20%26%20Cakes!5e0!3m2!1spt-BR!2sbr!4v1795398881466!5m2!1spt-BR!2sbr" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
     </section>
+
     <section class="footer">
         <div class="share">
-            <i class="fa-brands fa-instagram icone" style="color: white;"></i>
-            <i class="fa-brands fa-facebook icone" style="color: white;"></i>
-            <i class="fa-brands fa-tiktok icone" style="color: white;"></i>
-            <i class="fa-brands fa-whatsapp icone" style="color: white;"></i>
+            <i class="fa-brands fa-instagram icone"></i>
+            <i class="fa-brands fa-facebook icone"></i>
+            <i class="fa-brands fa-tiktok icone"></i>
+            <i class="fa-brands fa-whatsapp icone"></i>
         </div>
     </section>
+
     <script src="./script.js"></script>
+    <script>
+
+        const menuBtn = document.getElementById('menu-btn');
+        const navBar = document.getElementById('nav-bar');
+
+        menuBtn.addEventListener('click', () => {
+            navBar.classList.toggle('active');
+        });
+
+        document.querySelectorAll('.nav-bar a').forEach(link => {
+            link.addEventListener('click', () => {
+                navBar.classList.remove('active');
+            });
+        });
+    </script>
 </body>
 </html>

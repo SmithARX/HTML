@@ -342,6 +342,7 @@ footer{
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
     gap: 30px;
+    margin-bottom: 30px;
 }
 .initial-text{
     padding-top: 150px;
